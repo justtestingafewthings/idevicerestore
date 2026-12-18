@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - master
+      - macos-ci-test
 permissions:
   contents: write
 
